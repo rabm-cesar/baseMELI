@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de Equipes Jurídicas - Relatório Interativo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .content-toggle {
+            transition: max-height 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <div class="w-full max-w-5xl mx-auto my-10 md:my-16 px-4">
+        
+        <!-- Cabeçalho -->
+        <header class="text-center mb-12 md:mb-16">
+            <div class="mb-3 text-indigo-600 font-semibold">Análise de Produtividade</div>
+            <h1 class="text-3xl md:text-4xl font-bold text-slate-800">Relatório de Equipes Jurídicas</h1>
+            <p class="mt-3 text-slate-500 text-base max-w-2xl mx-auto">Análise da situação atual e proposta de reestruturação para otimização de performance.</p>
+        </header>
+
+        <!-- Card da Meta -->
+        <div class="mb-12 md:mb-16">
+             <div class="bg-white border-2 border-slate-200 rounded-xl p-6 max-w-sm mx-auto text-center shadow-sm">
+                <p class="text-lg text-indigo-700 font-medium">Meta de Produtividade</p>
+                <p class="text-5xl font-bold text-indigo-600 mt-2">25</p>
+                <p class="text-base text-indigo-500 mt-1">unidades/dia por advogado</p>
+            </div>
+        </div>
+
+        <!-- Seção Principal de Análise -->
+        <main class="bg-white rounded-2xl shadow-lg overflow-hidden p-8 md:p-12">
+            <h2 class="text-2xl font-bold text-slate-800 text-center mb-10">Análise e Proposta</h2>
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12">
+                
+                <!-- Coluna DE e SE -->
+                <div class="flex flex-col">
+                    <div id="toggle-de" class="flex justify-between items-center cursor-pointer border-b-2 pb-2 border-slate-200">
+                        <h3 class="text-xl font-bold text-slate-800">Equipe DE e SE</h3>
+                        <svg class="toggle-icon w-5 h-5 text-slate-500 transition-transform transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    
+                    <div id="content-de" class="content-toggle overflow-hidden space-y-4 mt-4">
+                        <!-- Situação Atual -->
+                        <div class="bg-amber-50 border-2 border-amber-200 p-5 rounded-xl">
+                            <p class="font-semibold text-amber-800">Situação Atual (5 Advogados)</p>
+                            <p class="text-4xl font-bold text-amber-600 my-2">29</p>
+                            <div class="bg-amber-100 text-amber-800 text-xs font-bold py-2 px-3 rounded-full inline-flex items-center">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                16% ACIMA DA META
+                            </div>
+                        </div>
+
+                        <!-- Proposta -->
+                        <div class="bg-slate-100 p-5 rounded-xl border-2">
+                            <p class="font-semibold text-slate-800">Proposta</p>
+                            <p class="text-slate-600 font-medium mt-1">Manter 5 advogados</p>
+                            <div class="mt-2 text-amber-700 font-bold py-2 px-3 rounded-full inline-flex items-center text-xs">
+                                🔴 PONTO DE ATENÇÃO
+                            </div>
+                            <p class="mt-3 text-xs text-slate-600">A equipe permanece sobrecarregada. Recomenda-se monitoramento e otimização de processos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna BA -->
+                <div class="flex flex-col">
+                    <div id="toggle-ba" class="flex justify-between items-center cursor-pointer border-b-2 pb-2 border-slate-200">
+                        <h3 class="text-xl font-bold text-slate-800">Equipe BA</h3>
+                        <svg class="toggle-icon w-5 h-5 text-slate-500 transition-transform transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    
+                    <div id="content-ba" class="content-toggle overflow-hidden space-y-4 mt-4">
+                        <!-- Situação Atual -->
+                        <div class="bg-red-50 border-2 border-red-200 p-5 rounded-xl">
+                            <p class="font-semibold text-red-800">Situação Atual (2 Advogados)</p>
+                            <p class="text-4xl font-bold text-red-600 my-2">35</p>
+                            <div class="bg-red-100 text-red-800 text-xs font-bold py-2 px-3 rounded-full inline-flex items-center">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                                40% ACIMA DA META
+                            </div>
+                        </div>
+
+                        <!-- Proposta -->
+                        <div class="bg-green-50 border-2 border-green-300 p-5 rounded-xl ring-4 ring-green-200">
+                            <p class="font-semibold text-green-800">Proposta</p>
+                            <p class="text-green-700 font-medium mt-1">Adicionar +1 advogado (Total 3)</p>
+                            <p class="text-4xl font-bold text-green-600 my-2">23,3</p>
+                            <div class="bg-green-100 text-green-800 font-bold py-2 px-3 rounded-full inline-flex items-center text-xs">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                META ATINGIDA
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const toggleDe = document.getElementById('toggle-de');
+        const contentDe = document.getElementById('content-de');
+        const toggleBa = document.getElementById('toggle-ba');
+        const contentBa = document.getElementById('content-ba');
+
+        function setupToggle(toggleElement, contentElement) {
+            // Set initial state to closed
+            contentElement.style.maxHeight = '0px';
+
+            toggleElement.addEventListener('click', () => {
+                const icon = toggleElement.querySelector('.toggle-icon');
+                const isOpen = contentElement.style.maxHeight !== '0px';
+
+                if (isOpen) {
+                    contentElement.style.maxHeight = '0px'; // Close it
+                    icon.classList.remove('rotate-180');
+                } else {
+                    contentElement.style.maxHeight = contentElement.scrollHeight + "px"; // Open it
+                    icon.classList.add('rotate-180');
+                }
+            });
+        }
+        
+        setupToggle(toggleDe, contentDe);
+        setupToggle(toggleBa, contentBa);
+
+    </script>
+</body>
+</html>
+
